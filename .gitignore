@@ -1,0 +1,13 @@
+.git/
+**/build/
+.gradle/
+*.log
+*.apk
+!release-assets/*.png
+local.properties
+design-system/
+/fonts/
+emulator.log
+ui_*.xml
+shot_*.png
+*.txt
